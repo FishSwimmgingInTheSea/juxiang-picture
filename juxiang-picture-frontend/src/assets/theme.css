@@ -1,0 +1,68 @@
+:root {
+  --jx-primary: #0f766e;
+  --jx-primary-hover: #115e59;
+  --jx-primary-soft: #f0fdfa;
+  --jx-primary-border: #99f6e4;
+  --jx-bg-canvas: #f5f7f8;
+  --jx-bg-surface: #ffffff;
+  --jx-bg-subtle: #f4f5f7;
+  --jx-border: #e4e7ec;
+  --jx-text-primary: #18181b;
+  --jx-text-secondary: #52525b;
+  --jx-text-muted: #71717a;
+  --jx-radius-sm: 8px;
+  --jx-radius-md: 12px;
+  --jx-radius-lg: 16px;
+  --jx-shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --jx-shadow-sm: 0 4px 14px rgba(16, 24, 40, 0.06);
+  --jx-shadow-md: 0 10px 28px rgba(16, 24, 40, 0.08);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--jx-bg-canvas);
+  color: var(--jx-text-primary);
+  font-family:
+    'Inter',
+    'PingFang SC',
+    'HarmonyOS Sans SC',
+    'Microsoft YaHei',
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 统一卡片与表单控件视觉规范 */
+.ant-card {
+  border-radius: var(--jx-radius-md);
+  border-color: var(--jx-border);
+  box-shadow: var(--jx-shadow-xs);
+}
+
+.ant-card .ant-card-head {
+  border-bottom-color: var(--jx-border);
+  font-weight: 600;
+}
+
+.ant-pagination {
+  margin-top: 20px;
+}
+
+/* 优化滚动条细节 */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #98a2b3;
+}
